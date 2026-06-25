@@ -1,0 +1,20 @@
+{
+  "name": "course-eval-bot-public",
+  "version": "1.0.0",
+  "description": "Course evaluation assistant that uses QR login each run without persisting browser auth state.",
+  "main": "auto-eval.js",
+  "scripts": {
+    "check-login": "node auto-eval.js --check-login",
+    "inspect": "node auto-eval.js --inspect",
+    "inspect-eval": "node auto-eval.js --inspect-eval",
+    "start": "node auto-eval.js",
+    "submit": "node auto-eval.js --submit"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "playwright": "^1.61.1"
+  }
+}
